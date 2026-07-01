@@ -4,5 +4,6 @@ coverage/
 .vitest/
 *.log
 .DS_Store
+.npmrc
 
 agents/
