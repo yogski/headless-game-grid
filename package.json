@@ -1,6 +1,6 @@
 {
   "name": "headless-game-grid",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Portable, framework-agnostic, ready-to-use headless 2D grid engine for turn-based games and puzzles.",
   "type": "module",
   "main": "./dist/index.js",
